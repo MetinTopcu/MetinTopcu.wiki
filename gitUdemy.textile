@@ -5,7 +5,8 @@ branching = projenin paralel versiyonlar denemek için bi yandan mysql bi yandan
 merging = branchingle aynı sanırım 
 
 									Visual Studio Code
-ctrl shift p yapıp arama yerini açıp git clone u seçip githubdan çekeceğimiz verinin adresini yapıştırdık mı githubdan veri çekebiliyoruz.
+proje çekme = ctrl shift p yapıp arama yerini açıp git clone u seçip githubdan çekeceğimiz verinin adresini yapıştırdık mı githubdan veri çekebiliyoruz.
+proje yükleme = publish branch diyince de projeyi githubda paylaşabiliyoruz.
 
 **discard changes = commit etmediğimiz tüm değişiklikleri siler.
 
