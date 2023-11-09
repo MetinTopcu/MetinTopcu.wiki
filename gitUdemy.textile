@@ -103,6 +103,9 @@ git stash drop "stash@{1}"      stash1 i sildim direkmen.
 
 
 								Visual Studio
+proje çekme = fork ile çektik sadece
+proje yükleme = normal altta yazan git'e basınca yükleniyor.
+
 Undo = discard changes ile aynı şeydir(projeye sağ tık sonra undo) son commite döner özellikler
 
 wiew history => sağ tık reset => keep changes  = bu şekilde sağ tık yaptığımız commite döneriz ama şuan ki özellikleride tut deriz
